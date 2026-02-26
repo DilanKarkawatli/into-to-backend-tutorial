@@ -1,0 +1,29 @@
+{
+  "name": "into-to-backend-tutorial",
+  "version": "1.0.0",
+  "description": "Following a tutorial on backend",
+  "homepage": "https://github.com/DilanKarkawatli/into-to-backend-tutorial#readme",
+  "bugs": {
+    "url": "https://github.com/DilanKarkawatli/into-to-backend-tutorial/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DilanKarkawatli/into-to-backend-tutorial.git"
+  },
+  "license": "ISC",
+  "author": "Dilan",
+  "type": "module",
+  "main": "backend/src/index.js",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.2",
+    "nodemon": "^3.1.14"
+  }
+}
